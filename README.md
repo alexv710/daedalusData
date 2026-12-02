@@ -423,11 +423,12 @@ This project is licensed under the GNU General Public License v3.0 - see the LIC
 If you use DaedalusData in your research, please cite:
 
 ```
-@article{wyss2023daedalusdata,
+@article{wyss2026daedalusdata,
   title={DaedalusData: A Dockerized Tool for Exploration, Knowledge Externalization and Labeling of Image Collections},
   author={Wyss, Alexander},
-  journal={tbd},
-  year={tbd}
+  journal={Journal of Open Source Software},
+  year={2026},
+  note={under review}
 }
 ```
 
