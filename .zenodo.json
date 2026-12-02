@@ -1,0 +1,20 @@
+{
+  "title": "DaedalusData: A Dockerized Tool for Exploration, Knowledge Externalization and Labeling of Image Collections",
+  "upload_type": "software",
+  "description": "DaedalusData is an open-source tool for exploring and labeling collections of 2D images. It shows a collection as a two-dimensional projection of image thumbnails and lets users filter, select and label images in the same web interface. It runs locally with Docker Compose.",
+  "creators": [
+    {
+      "name": "Wyss, Alexander",
+      "orcid": "0009-0009-2763-3186",
+      "affiliation": "Independent Researcher, Switzerland; Roche Pharma Research and Early Development (pRED), Basel, Switzerland"
+    }
+  ],
+  "license": "gpl-3.0-only",
+  "keywords": [
+    "visual analytics",
+    "image data",
+    "data labeling",
+    "dimensionality reduction",
+    "Docker"
+  ]
+}

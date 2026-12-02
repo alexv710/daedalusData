@@ -15,9 +15,9 @@ authors:
     orcid: 0009-0009-2763-3186
     affiliation: "1, 2"
 affiliations:
-  - name: Independent Researcher
+  - name: Independent Researcher, Switzerland
     index: 1
-  - name: Roche pRED
+  - name: Roche Pharma Research and Early Development (pRED), Basel, Switzerland
     index: 2
 date: 20 March 2025
 bibliography: paper.bib
